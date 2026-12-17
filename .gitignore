@@ -1,0 +1,7 @@
+*.blend*
+*.psd
+*.zip
+*.key
+.env*
+Thumbs.db
+.DS_Store
